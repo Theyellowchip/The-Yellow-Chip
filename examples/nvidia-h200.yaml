@@ -1,0 +1,10 @@
+kind: silicon
+name: Nvidia H200-class (example placeholder)
+notes: |
+  Example data. Replace with actual figures as needed.
+signals:
+  fp8_tflops: 1800
+  int8_tops: 30000
+  mem_gb: 141
+  tdp_watts: 700
+  price_usd: 30000

@@ -1,0 +1,9 @@
+kind: snack
+name: Yellow Chip — Nacho Cheese Triangle
+notes: |
+  Launched on National Nachos Day. Loud crunch, addictive seasoning, party-friendly.
+signals:
+  crunch_db: 82
+  seasoning_intensity: 8.5
+  brand_power: 7.5
+  shareability: 9.0

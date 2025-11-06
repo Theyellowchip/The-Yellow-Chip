@@ -1,0 +1,10 @@
+kind: bluechip
+name: AAPL (example placeholder)
+notes: |
+  Example only. Replace with your real data source.
+signals:
+  mcap_usd: 3000000000000
+  avg_daily_liquidity_usd: 15000000000
+  holders_count: 10000000
+  age_years: 44
+  drawdown_1y: -0.10

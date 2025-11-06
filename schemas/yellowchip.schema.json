@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "YellowChip",
+  "type": "object",
+  "required": [
+    "kind",
+    "name",
+    "signals"
+  ],
+  "properties": {
+    "kind": {
+      "type": "string",
+      "enum": [
+        "bluechip",
+        "silicon",
+        "snack"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "notes": {
+      "type": "string"
+    },
+    "signals": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mcap_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "avg_daily_liquidity_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "holders_count": {
+          "type": "number",
+          "minimum": 0
+        },
+        "age_years": {
+          "type": "number",
+          "minimum": 0
+        },
+        "drawdown_1y": {
+          "type": "number"
+        },
+        "fp8_tflops": {
+          "type": "number",
+          "minimum": 0
+        },
+        "int8_tops": {
+          "type": "number",
+          "minimum": 0
+        },
+        "mem_gb": {
+          "type": "number",
+          "minimum": 0
+        },
+        "tdp_watts": {
+          "type": "number",
+          "minimum": 0
+        },
+        "price_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "crunch_db": {
+          "type": "number",
+          "minimum": 0
+        },
+        "seasoning_intensity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "brand_power": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "shareability": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 10
+        }
+      }
+    }
+  }
+}

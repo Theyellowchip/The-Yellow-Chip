@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD54D"/>
+      <stop offset="100%" stop-color="#FFC107"/>
+    </linearGradient>
+  </defs>
+  <polygon points="50,5 95,85 5,85" fill="url(#g)" stroke="#F5C242" stroke-width="2"/>
+  <circle cx="35" cy="50" r="3" fill="#E6A400"/>
+  <circle cx="55" cy="60" r="2.5" fill="#E6A400"/>
+  <circle cx="65" cy="45" r="2.5" fill="#E6A400"/>
+  <text x="50" y="95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#7A5E00">YELLOW CHIP</text>
+</svg>
